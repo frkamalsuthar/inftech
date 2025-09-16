@@ -1,0 +1,106 @@
+@media only screen and (max-width: 900px){
+    header .header .menu{
+        display: inline-flex;
+        position: absolute;
+        right: 35px;
+    }
+
+    header .header  .menu .close-btn{
+        display: none;
+    }
+
+    #check:checked~.menu .menu-btn{
+    	display: none;
+    }
+
+    #check:checked~.menu .close-btn{
+    	display: block;
+    }
+
+    header .header nav{
+    	background: #111;
+    	position: absolute;
+    	top: 120px;
+        right: 20px;
+        width: 0;
+    	height: 0;
+        display: grid;
+	    overflow: hidden;
+	    transition: 1s ease;
+        text-align: center;
+        border-radius: 50%;
+        z-index: 1;
+    }
+
+    #check:checked~nav{
+        width: 220px;
+        height: 220px;
+        border-radius: 10px;
+        padding: 15px;
+    }
+
+    .main-text h1{
+        font-size: 9vw;
+    }
+    
+    .services .sbody .sbright h2{
+        font-size: 15px;
+    }
+}
+
+@media only screen and (max-width: 768px){
+    .main-text h1{
+        font-size: 10vw;
+    }
+}
+
+@media only screen and (max-width: 690px){
+    .services .sbody{
+        display: grid;
+    }
+    
+    .services .sbody .sbleft,
+    .services .sbody .sbright{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .services .shead h1,
+    .work .whead h1,
+    .contact .chead h1{
+        font-size: 20px;
+    }
+
+    .work .wbody .wb1,
+    .work .wbody .wb2{
+        display: grid;
+    }
+    
+    .work .wbody .wb1 .wimg,
+    .work .wbody .wb2 .wimg{
+        width: 100%;
+        margin: 0 0 20px 0;
+    }
+
+    .contact .cbody form input,
+    .contact .cbody form textarea,
+    .contact .cbody form button{
+        width: 80vw;
+    }
+}
+
+@media only screen and (max-width: 425px){
+    .main-text h1{
+        font-size: 15vw;
+    }
+    
+    .services .sbody .sbright h2{
+        font-size: 14px;
+    }
+
+    .contact .cbody form input,
+    .contact .cbody form textarea,
+    .contact .cbody form button{
+        width: 90vw;
+    }
+}
